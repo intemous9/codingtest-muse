@@ -4,27 +4,43 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="16dp">
+    android:background="?attr/selectableItemBackground"
+    android:minHeight="56dp"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="16dp">
 
     <TextView
-        android:id="@+id/textView_id"
+        android:id="@+id/inventoryIdTextView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        app:layout_constraintTop_toTopOf="parent"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        android:textSize="14sp"
-        tools:text="1"
-        />
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="1" />
 
     <TextView
-        android:id="@+id/textView_title"
+        android:id="@+id/inventoryTitleTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:ellipsize="end"
+        android:maxLines="2"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/inventoryQuantityTextView"
+        app:layout_constraintStart_toEndOf="@id/inventoryIdTextView"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="在庫タイトル" />
+
+    <TextView
+        android:id="@+id/inventoryQuantityTextView"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintStart_toEndOf="@id/textView_id"
-        android:layout_marginHorizontal="16dp"
         android:textSize="14sp"
-        tools:text="title"
-        />
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="10 個" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

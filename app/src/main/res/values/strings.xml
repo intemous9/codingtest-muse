@@ -2,4 +2,29 @@
     <string name="app_name">zaico codingtest</string>
     <string name="first_fragment_label">在庫一覧</string>
     <string name="second_fragment_label">在庫詳細</string>
+    <string name="add_inventory_label">在庫追加</string>
+    <string name="add_inventory_content_description">在庫を追加する</string>
+
+    <string name="inventory_search_hint">タイトルで検索</string>
+    <string name="inventory_list_empty">在庫データがありません</string>
+
+    <string name="inventory_detail_id">ID</string>
+    <string name="inventory_detail_image">在庫画像</string>
+    <string name="inventory_detail_image_description">在庫画像（未設定）</string>
+    <string name="inventory_detail_title">タイトル</string>
+    <string name="inventory_detail_quantity">数量</string>
+    <string name="inventory_detail_place">保管場所</string>
+    <string name="inventory_detail_category">カテゴリ</string>
+    <string name="inventory_detail_state">状態</string>
+    <string name="inventory_detail_etc">備考</string>
+    <string name="inventory_detail_empty_value">-</string>
+
+    <string name="add_inventory_title_hint">タイトル（必須）</string>
+    <string name="add_inventory_quantity_hint">数量（任意）</string>
+    <string name="add_inventory_unit_hint">単位（任意）</string>
+    <string name="add_inventory_place_hint">保管場所（任意）</string>
+    <string name="add_inventory_category_hint">カテゴリ（任意）</string>
+    <string name="add_inventory_submit">登録する</string>
+    <string name="add_inventory_success">「%1$s」を登録しました</string>
+    <string name="inventory_id_value">%1$d</string>
 </resources>
